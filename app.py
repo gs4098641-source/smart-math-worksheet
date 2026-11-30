@@ -1,3 +1,4 @@
+# Author: Garima | Copyright (c) 2026
 """Smart Worksheet Maker  --  run with:  streamlit run app.py
 
 Ek hi file. Sections:
