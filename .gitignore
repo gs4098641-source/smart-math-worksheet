@@ -1,0 +1,6 @@
+accounts.json
+accounts.json.bak
+accounts.json.tmp
+accounts.json.corrupt-*
+__pycache__/
+.venv/
